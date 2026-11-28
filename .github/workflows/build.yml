@@ -1,6 +1,7 @@
 name: Build Custom Frida
 
 on:
+  workflow_dispatch:
   workflow_call:
     inputs:
       frida_version:
